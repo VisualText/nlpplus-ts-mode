@@ -1,5 +1,7 @@
 # nlpplus-ts-mode
 
+[![PyPI: NLPPlus](https://img.shields.io/pypi/v/NLPPlus?label=PyPI%20NLPPlus&logo=pypi&logoColor=white)](https://pypi.org/project/NLPPlus/) [![npm: nlpplus](https://img.shields.io/npm/v/nlpplus?label=npm%20nlpplus&logo=npm)](https://www.npmjs.com/package/nlpplus)
+
 [![CI](https://github.com/VisualText/nlpplus-ts-mode/actions/workflows/ci.yml/badge.svg)](https://github.com/VisualText/nlpplus-ts-mode/actions/workflows/ci.yml)
 
 Emacs major modes for [NLP++](https://visualtext.org) and the files an NLP++ analyzer is made of.
