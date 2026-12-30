@@ -178,7 +178,7 @@ that cannot load ABI 15."
    :feature 'keyword
    '((section_start) @font-lock-preprocessor-face
      (section_end) @font-lock-preprocessor-face
-     ["if" "else" "while" "return"] @font-lock-keyword-face)
+     ["if" "else" "while" "for" "break" "continue" "return"] @font-lock-keyword-face)
 
    :language 'nlpplus
    :feature 'definition
@@ -256,7 +256,7 @@ that cannot load ABI 15."
      ((node-is ,(rx bos "}" eos)) parent-bol 0)
      ((node-is ,(rx bos "else" eos)) parent-bol 0)
      ((parent-is ,(rx bos "block" eos)) parent-bol nlpplus-ts-mode-indent-offset)
-     ((parent-is ,(rx bos (or "if_statement" "while_statement") eos))
+     ((parent-is ,(rx bos (or "if_statement" "while_statement" "for_statement") eos))
       parent-bol nlpplus-ts-mode-indent-offset)
      ;; A rule starts at the margin with its suggested node; its elements
      ;; and the closing @@ go under it.
